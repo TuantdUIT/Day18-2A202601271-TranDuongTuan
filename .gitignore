@@ -1,0 +1,8 @@
+.transcribe-venv/
+__pycache__/
+*.pyc
+recording-transcript.txt
+tuan-transcript.txt
+rin-transcript.txt
+.pytest_cache/
+.DS_Store

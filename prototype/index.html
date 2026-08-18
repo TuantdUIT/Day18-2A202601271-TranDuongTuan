@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Radar Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">VLEARN / DAY 18 LAB</p>
+        <h1>Support Radar</h1>
+      </div>
+      <div class="topbar-meta">
+        <span class="meta-label">Today</span>
+        <strong>30 min review window</strong>
+        <button id="resetButton" class="button button-quiet" type="button">Reset</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="context-strip" aria-labelledby="context-title">
+        <div>
+          <p class="eyebrow">COMMON CONTEXT</p>
+          <h2 id="context-title">Decide who needs support first</h2>
+          <p class="context-copy">You are supporting an online Python cohort. Review the same five learner records in each option, then choose who you would contact first and why.</p>
+        </div>
+        <div class="context-facts">
+          <div><span>Cohort</span><strong>80 learners</strong></div>
+          <div><span>Available time</span><strong>30 minutes</strong></div>
+          <div><span>Outcome</span><strong>One next support action</strong></div>
+        </div>
+      </section>
+
+      <nav class="mode-tabs" aria-label="Solution options">
+        <button class="mode-tab is-active" data-mode="a" type="button"><span>Option A</span><small>Instructor-led</small></button>
+        <button class="mode-tab" data-mode="b" type="button"><span>Option B</span><small>AI queue</small></button>
+        <button class="mode-tab" data-mode="c" type="button"><span>Option C</span><small>Learner signal</small></button>
+      </nav>
+
+      <section id="prototype" class="prototype" aria-live="polite"></section>
+    </main>
+
+    <footer class="footer-note">
+      <span>Prototype fixture only. No real learner data or messages are sent.</span>
+      <span id="statusText">Option A ready</span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
